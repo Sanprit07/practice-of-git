@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+
+<!-- internal yaha(head ke andar) lgate hai -->
+ <style>
+h1{
+    /* background-color: rgb(0, 0, 0);color: rgb(99, 199, 207);
+     */
+}
+h2{
+    /* color:rgb(10, 208, 198) */
+    /* rgba for transparency of colour */
+    /* color: #F0A54A (THIS IS HEXA) */
+}
+
+  /* div: */
+
+/* div{
+    /* height: 140px;
+    width:190-px;
+    background-color: rgb(131, 128, 132);
+} */ */
+ </style>
+ 
+
+
+</head>
+<body>
+    <!-- inlign -->
+    <!-- <h1 style="color:rgb(26, 152, 225); background-color: rgb(8, 8, 7);"> Hi , I am Sanprit</h1>
+    <p style="background-color:rgb(76, 182, 231)"> This is CSS</p>
+     --> 
+
+
+
+
+    <!-- internal -->
+     <!-- <h1>This is internal</h1>
+     <h2>hello</h2> -->
+
+
+     <!-- div:To make the container -->
+      <!-- <div>
+        <h1>This is div</h1>
+        <h2>hello</h2>
+      </div> -->
+
+      <!-- span tag:to add css to any particular element -->
+       
+
+
+
+    
+</body>
+</html>
